@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>3D Showcase — Alexrusso3108</title>
+    <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+    <style>
+      body { background:#0b0b0b; color:white; font-family:Inter, sans-serif; text-align:center; }
+      h1 { color:#00BFFF; }
+      model-viewer { width:80%; height:500px; margin:20px auto; border-radius:12px; }
+      footer { margin-top:40px; color:#aaa; font-size:14px; }
+    </style>
+  </head>
+  <body>
+    <h1>3D Showcase — Interactive Models</h1>
+    <p>Click, rotate, and zoom — works in browser and AR-enabled on mobile!</p>
+
+    <model-viewer src="https://modelviewer.dev/shared-assets/models/Astronaut.glb" 
+                  alt="Astronaut" camera-controls auto-rotate ar ios-src="https://modelviewer.dev/shared-assets/models/Astronaut.usdz">
+    </model-viewer>
+
+    <model-viewer src="https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Models/master/2.0/DamagedHelmet/glTF-Binary/DamagedHelmet.glb" 
+                  alt="Damaged Helmet" camera-controls auto-rotate>
+    </model-viewer>
+
+    <model-viewer src="https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Models/master/2.0/FlightHelmet/glTF-Binary/FlightHelmet.glb" 
+                  alt="Flight Helmet" camera-controls auto-rotate>
+    </model-viewer>
+
+    <footer>Made with ❤️ by Alexrusso3108 — powered by model-viewer</footer>
+  </body>
+</html>
